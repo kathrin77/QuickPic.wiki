@@ -8,7 +8,7 @@ Wähle auf der Startseite dein Quiz-Thema aus.
 * Wenn deine Antwort falsch war, wird der Button rot und du verlierst ein Leben ![](https://panjutorials.de/wp-content/uploads/2016/06/lives1.png). 
 * Wenn du ein Level (5 Runden) schaffst, erhältst du ein Leben zurück. 
 * Du hast beim Start 3 Leben, wenn du sie alle verloren hast, ist das Spiel vorbei, du musst von vorne beginnen.
-* Wenn du es durch alle 3 Level schaffst, werden dir deine Punkte angezeigt.
+* Wenn du es durch alle 3 Level schaffst, werden dir deine Punkte und die Bestenliste angezeigt.
 * Falls du es unter die Top-3 schaffst, darfst du dich auf der Bestenliste eintragen. 
 * Ansonsten kannst du zurück zum Start und ein neues Spiel starten.
 
